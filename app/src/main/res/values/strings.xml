@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">DevDesk</string>
+    <string name="app_tagline">Your personal coding workspace</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_snippets">Snippets</string>
+    <string name="nav_commands">Commands</string>
+    <string name="nav_toolbox">Toolbox</string>
+    <string name="nav_workflow">Workflow</string>
+    <string name="nav_settings">Settings</string>
+    <string name="quick_capture">Quick Capture</string>
+    <string name="action_open_menu">Open navigation drawer</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_copy">Copy</string>
+</resources>
